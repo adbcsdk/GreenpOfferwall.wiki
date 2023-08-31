@@ -34,9 +34,13 @@ SDK를 사용할 수 없습니다.
 
 <pre><code>&lt;uses-permission android:name="android.permission.INTERNET"/&gt;
 &lt;uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/&gt;
-&lt;uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32"/&gt;
-&lt;uses-permission android:name="android.permission.READ_MEDIA_IMAGES" android:minSdkVersion="33"/&gt;
-&lt;uses-permission android:name="com.google.android.gms.permission.AD_ID"/&gt;</code></pre>
+&lt;uses-permission android:name="com.google.android.gms.permission.AD_ID"/&gt;
+
+&lt;!-- CS 첨부파일 등록을 위해 외부 파일 접근권한이 필요합니다. api level에 따라 선택해서 선언해주세요. --&gt;
+&lt;!-- api level 32 이하 --&gt;
+&lt;uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/&gt;
+&lt;!-- api level 33 이상 --&gt;
+&lt;uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/&gt;</code></pre>
 
 <br><br>
 
