@@ -23,7 +23,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     implementation 'androidx.appcompat:appcompat:1.4.1'
     implementation 'com.google.android.material:material:1.6.0'
 
-    implementation 'com.adbc.sdk.greenp.v3:greenp_v3:1.0@aar'
+    implementation 'com.adbc.sdk.greenp.v3:greenp_v3:3.0@aar'
 }</code></pre>
 
 <br><br>
@@ -34,7 +34,8 @@ SDK를 사용할 수 없습니다.
 
 <pre><code>&lt;uses-permission android:name="android.permission.INTERNET"/&gt;
 &lt;uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/&gt;
-&lt;uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/&gt;
+&lt;uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32"/&gt;
+&lt;uses-permission android:name="android.permission.READ_MEDIA_IMAGES" android:minSdkVersion="33"/&gt;
 &lt;uses-permission android:name="com.google.android.gms.permission.AD_ID"/&gt;</code></pre>
 
 <br><br>
@@ -56,10 +57,10 @@ SDK를 사용할 수 없습니다.
 * @params
 *   - Context context
 *   - String appCode ( 발급받은 매체 코드 )
-*   - String appUserId ( 매체사 유저 아이디 )
+*   - String appUid( 매체사 유저 아이디 )
 *   - OnGreenpRewardListener listener
 * */
-GreenpReward.init(Context context, String appCode, String appUserId, GreenpReward.OnGreenpRewardListener listener);</pre>
+GreenpReward.init(Context context, String appCode, String appUid, GreenpReward.OnGreenpRewardListener listener);</pre>
 
 ※ 유저 구분값 생성 규칙
 1. 각각의 유저별 고유한 값을 이용해야 합니다.
@@ -97,14 +98,14 @@ builder.showOfferwall(Activity activity);</pre>
 
 ### 배너 호출
 
-Activity가 아닌 띠, navive, popup 형태의 배너를 이용하고자 하는 경우 호출합니다.
+Activity가 아닌 띠, native, popup 형태의 배너를 이용하고자 하는 경우 호출합니다.
 
 #### 배너 요청 함수
 
 <pre>/**
 * @params
 *   - Activity activity
-*   - int bannerType ( 배너 형태 - BANNER_320x50, BANNER_POPUP, BANNER_MINI )
+*   - int bannerType ( 배너 형태 - OfferwallBuilder.BANNER_320x50, OfferwallBuilder.BANNER_POPUP, OfferwallBuilder.BANNER_MINI )
 *   - OnRequestBannerListener listener
 * */
 builder.requestBanner(Activity activity, int bannerType, OfferwallBuilder.OnRequestBannerListener listener);</pre>
