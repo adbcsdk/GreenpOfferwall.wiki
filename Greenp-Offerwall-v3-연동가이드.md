@@ -23,7 +23,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     implementation 'androidx.appcompat:appcompat:1.4.1'
     implementation 'com.google.android.material:material:1.6.0'
 
-    implementation 'com.adbc.sdk.greenp.v3:greenp_v3:3.0@aar'
+    implementation 'com.adbc.sdk.greenp.v3:greenp_v3:3.0.0@aar'
 }</code></pre>
 
 <br><br>
@@ -37,9 +37,9 @@ SDK를 사용할 수 없습니다.
 &lt;uses-permission android:name="com.google.android.gms.permission.AD_ID"/&gt;
 
 &lt;!-- CS 첨부파일 등록을 위해 외부 파일 접근권한이 필요합니다. api level에 따라 선택해서 선언해주세요. --&gt;
-&lt;!-- api level 32 이하 --&gt;
+&lt;!-- targetSdk 32 이하 --&gt;
 &lt;uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/&gt;
-&lt;!-- api level 33 이상 --&gt;
+&lt;!-- targetSdk 33 이상 --&gt;
 &lt;uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/&gt;</code></pre>
 
 <br><br>
