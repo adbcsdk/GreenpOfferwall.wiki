@@ -89,7 +89,11 @@ OnGreenpRewardListener 를 통해 SDK 초기화에대한 성공을 리턴받으�
 
 //필요한 경우 매체 고유키를 등록합니다. ( 광고 참여에 대한 postback 전송 시 전달될 리퍼러 )
 builder.setAppUniqKey(String appUniqKey);
-//GreenpReward.getOfferwallBuilder().setAppUniqKey(String appUniqKey);</pre>
+//GreenpReward.getOfferwallBuilder().setAppUniqKey(String appUniqKey);
+
+//그린피의 기본 폰트설정 사용여부를 설정합니다. 
+//true로 설정한 경우 그린피 기본폰트, false로 설정한 경우 시스템폰트를 적용합니다. ( 기본값 false )
+builder.useGreenpFontStyle(boolean use);</pre>
 
 # SDK 사용법
 
