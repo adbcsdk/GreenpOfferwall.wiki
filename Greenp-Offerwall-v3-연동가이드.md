@@ -42,6 +42,21 @@ SDK를 사용할 수 없습니다.
 &lt;!-- targetSdk 33 이상 --&gt;
 &lt;uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/&gt;</code></pre>
 
+### HTTP 허용 관련
+그린피 SDK 에서는 HTTPS 를 사용하고 있지 않습니다. 따라서 SDK의 AndroidManifest.xml 을 통해 아래의 내용을 포함하고 있습니다.
+
+<pre><code>&lt;application
+...
+android:usesCleartextTraffic="true"&gt;
+...
+&lt;application/&gt;</code></pre>
+
+앱의 보안을 위해 HTTP 프로토콜을 허용하지 않고자 하시는 경우 usesCleartextTraffic 을 false 로 변경 후 
+<br>
+network_security_config.xml 에 아래의 도메인을 예외사항으로 추가해주세요.
+
+<pre><code>&lt;domain includeSubdomains="true">greenp.kr/&gt;</code></pre>
+
 <br><br>
 
 # Proguard 설정
