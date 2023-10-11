@@ -1,4 +1,4 @@
-<pre>SDK 최신버전은 3.0 입니다.</pre>
+<pre>SDK 최신버전은 3.0.1 입니다.</pre>
 
 # build.gradle 설정
 
@@ -23,7 +23,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     implementation 'androidx.appcompat:appcompat:1.4.1'
     implementation 'com.google.android.material:material:1.6.0'
 
-    implementation 'com.adbc.sdk.greenp.v3:greenp_v3:3.0.0@aar'
+    implementation 'com.adbc.sdk.greenp.v3:greenp_v3:3.0.1@aar'
 }</code></pre>
 
 <br><br>
