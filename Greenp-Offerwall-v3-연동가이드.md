@@ -55,7 +55,8 @@ android:usesCleartextTraffic="true"&gt;
 <br>
 network_security_config.xml 에 아래의 도메인을 예외사항으로 추가해주세요.
 
-<pre><code>&lt;domain includeSubdomains="true">greenp.kr/&gt;</code></pre>
+<pre><code>&lt;domain includeSubdomains="true"&gt;greenp.kr&lt;/domain&gt;</code>
+&lt;domain includeSubdomains="true"&gt;decaffeine.net&lt;/domain&gt;</pre>
 
 <br><br>
 
