@@ -54,7 +54,8 @@ android:usesCleartextTraffic="true"&gt;
 
 앱의 보안을 위해 HTTP 프로토콜을 허용하지 않고자 하시는 경우 usesCleartextTraffic 을 false 로 변경 후 
 <br>
-network_security_config.xml 에 아래의 도메인을 예외사항으로 추가해주세요.
+network_security_config.xml 에 아래의 도메인을 예외사항으로 추가해주세요.<br>
+(허용이 필요한 도메인의 목록은 예고없이 추가/삭제 될 수 있습니다.)
 
 <pre><code>&lt;domain includeSubdomains="true"&gt;greenp.kr&lt;/domain&gt;
 &lt;domain includeSubdomains="true"&gt;decaffeine.net&lt;/domain&gt;
