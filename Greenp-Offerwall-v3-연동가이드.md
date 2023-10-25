@@ -42,8 +42,9 @@ SDK를 사용할 수 없습니다.
 &lt;!-- targetSdk 33 이상 --&gt;
 &lt;uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/&gt;</code></pre>
 
-### HTTP 허용 관련
-그린피 SDK 에서는 HTTPS 를 사용하고 있지 않습니다. 따라서 SDK의 AndroidManifest.xml 을 통해 아래의 내용을 포함하고 있습니다.
+### HTTP 트래픽 허용 관련
+그린피 SDK 에서는 HTTPS 를 사용하고 있지 않습니다. 따라서 SDK의 AndroidManifest.xml 을 통해 아래의 내용을 포함하고 있습니다.<br>
+(그린피에서는 많은 광고사를 실시간으로 연동하고 있어 여러 도메인이 추가/삭제 될 수 있습니다. 가급적 모든 HTTP 트래픽의 허용을 권장드립니다.)
 
 <pre><code>&lt;application
 ...
@@ -55,8 +56,9 @@ android:usesCleartextTraffic="true"&gt;
 <br>
 network_security_config.xml 에 아래의 도메인을 예외사항으로 추가해주세요.
 
-<pre><code>&lt;domain includeSubdomains="true"&gt;greenp.kr&lt;/domain&gt;</code>
-&lt;domain includeSubdomains="true"&gt;decaffeine.net&lt;/domain&gt;</pre>
+<pre><code>&lt;domain includeSubdomains="true"&gt;greenp.kr&lt;/domain&gt;
+&lt;domain includeSubdomains="true"&gt;decaffeine.net&lt;/domain&gt;
+&lt;domain includeSubdomains="true"&gt;adboost.co.kr&lt;/domain&gt;</code></pre>
 
 <br><br>
 
