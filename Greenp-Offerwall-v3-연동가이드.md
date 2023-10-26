@@ -1,4 +1,4 @@
-<pre>SDK 최신버전은 3.0.2 입니다.</pre>
+<pre>SDK 최신버전은 3.0.3 입니다.</pre>
 
 # build.gradle 설정
 
@@ -23,7 +23,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     implementation 'androidx.appcompat:appcompat:1.4.1'
     implementation 'com.google.android.material:material:1.6.0'
 
-    implementation 'com.adbc.sdk.greenp.v3:greenp_v3:3.0.2@aar'
+    implementation 'com.adbc.sdk.greenp.v3:greenp_v3:3.0.3@aar'
 }</code></pre>
 
 <br><br>
@@ -132,7 +132,8 @@ Activity가 아닌 띠, native, popup 형태의 배너를 이용하고자 하는
 <pre>/**
 * @params
 *   - Activity activity
-*   - int bannerType ( 배너 형태 - OfferwallBuilder.BANNER_320x50, OfferwallBuilder.BANNER_POPUP, OfferwallBuilder.BANNER_MINI )
+*   - int bannerType ( 배너 형태 - OfferwallBuilder.BANNER_320x50, OfferwallBuilder.BANNER_POPUP, 
+*      OfferwallBuilder.BANNER_MINI, OfferwallBuilder.BANNER_FRAGMENT )
 *   - OnRequestBannerListener listener
 * */
 builder.requestBanner(Activity activity, int bannerType, OfferwallBuilder.OnRequestBannerListener listener);</pre>
@@ -151,7 +152,8 @@ interface OnRequestBannerListener.onResult(boolean result, String errMsg, Greenp
 
 <pre>/**
 * @method
-*   - View getView() ( 띠, 미니배너 요청 시 배너 view를 요청 )
+*   - View getView() ( 띠, 미니배너 요청 시 배너 view를 반환 )
+*   - View getFragment() ( 오퍼월 Fragment 요청 시 Fragement 를 반환 )
 *   - void showPopupBanner ( popup 배너 요청 시 팝업배너 호출 )
 * */
 class GreenpBanner</pre>
