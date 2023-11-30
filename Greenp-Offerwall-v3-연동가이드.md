@@ -1,4 +1,4 @@
-<pre>SDK 최신버전은 3.1.0 입니다.</pre>
+<pre>SDK 최신버전은 3.1.1 입니다.</pre>
 
 # build.gradle 설정
 
